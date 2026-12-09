@@ -28,17 +28,6 @@ namespace MovieAPI
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
             builder.Services.AddOpenApi();
 
-            // Tillåter att Blazor Web-appen får anropa API:t från webbläsaren.
-            builder.Services.AddCors(options =>
-            {
-                options.AddPolicy("BlazorWebAppMovieAPI", policy =>
-                {
-                    policy.WithOrigins("https://localhost:7229")
-                          .AllowAnyHeader()
-                          .AllowAnyMethod();
-                });
-            });
-
             var app = builder.Build();
 
             // Configure the HTTP request pipeline.
@@ -55,8 +44,6 @@ namespace MovieAPI
             }
 
             app.UseHttpsRedirection();
-
-            app.UseCors("BlazorWebAppMovieAPI"); // Måste ligga före MapControllers/MapRazorComponents.
 
             app.UseAuthorization();
 

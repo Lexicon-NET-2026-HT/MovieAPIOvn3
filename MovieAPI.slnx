@@ -1,4 +1,3 @@
 <Solution>
-  <Project Path="../BlazorWebAppMovieAPI/BlazorWebAppMovieAPI.csproj" Id="70da54c5-41c1-41ba-be11-79d264e9fcf1" />
   <Project Path="MovieAPI.csproj" />
 </Solution>

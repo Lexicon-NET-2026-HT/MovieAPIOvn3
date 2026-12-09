@@ -18,18 +18,5 @@ namespace MovieAPI.DTOs
         // Relationer
         public List<ReviewDto> Reviews { get; set; } = new();
         public List<ActorDto> Actors { get; set; } = new();
-
-        // DTOs/MovieDetailDto.cs - detaljerad vy
-        //public record MovieDetailDto(
-        //    int Id,
-        //    string Title,
-        //    int Year,
-        //    int Duration,
-        //    string Genre,
-        //    string? Synopsis,
-        //    string? Language,
-        //    decimal? Budget,
-        //    List<ReviewDto> Reviews,
-        //    List<ActorDto> Actors
     }
 }
